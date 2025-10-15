@@ -1,5 +1,7 @@
 Ik heb de site van de basic-fit getest met lighthouse en de score die daaruit is gekomen is 95 accebilty.
 
+<img width="469" height="311" alt="Schermafbeelding 2025-10-15 093947" src="https://github.com/user-attachments/assets/cf4c92d8-d826-4432-9fdb-4e922ed8c6c0" />
+
 Mijn bevindingen wat beter kan:
 
 De kleur van de background en de foreground contrast ratio.
