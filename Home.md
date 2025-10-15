@@ -4,9 +4,9 @@ Ik heb de site van de basic-fit getest met lighthouse en de score die daaruit is
 
 Mijn bevindingen wat beter kan:
 
-De kleur van de background en de foreground contrast ratio.
-De heading volgorde klopt niet.
-De tab verliest snel focus.
+1. De kleur van de background en de foreground contrast ratio.
+2. De heading volgorde klopt niet.
+3. De tab verliest snel focus.
 
 Als dit verbeterd zou worden zouden ze score van 100!
 
