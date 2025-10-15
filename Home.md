@@ -7,7 +7,7 @@ Mijn bevindingen wat beter kan:
 1. De kleur van de background en de foreground contrast ratio.
 2. De heading volgorde klopt niet.
 3. De tab verliest snel focus.
-4. De screenreader springt niet heel handig van element naar element.
+4. De screenreader springt niet heel handig van element naar element, omdat de tab snel focus verliest.
 
 Als dit verbeterd zou worden zouden ze een score van 100 krijgen!
 
