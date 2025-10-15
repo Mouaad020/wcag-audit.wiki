@@ -5,7 +5,11 @@ Ik heb de site van de basic-fit getest met lighthouse en de score die daaruit is
 Mijn bevindingen wat beter kan:
 
 1. De kleur van de background en de foreground contrast ratio.
+<img width="457" height="78" alt="Schermafbeelding 2025-10-15 100219" src="https://github.com/user-attachments/assets/d2c49644-f48a-4f0d-8294-18ea2282e819" />
+
 2. De heading volgorde klopt niet.
+<img width="421" height="73" alt="Schermafbeelding 2025-10-15 100243" src="https://github.com/user-attachments/assets/e4ccca39-a933-4e67-bcd9-7d93cb688ff9" />
+
 3. De tab verliest snel focus.
 4. De screenreader springt niet heel handig van element naar element, omdat de tab snel focus verliest.
 
