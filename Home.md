@@ -8,7 +8,7 @@ Mijn bevindingen wat beter kan:
 2. De heading volgorde klopt niet.
 3. De tab verliest snel focus.
 
-Als dit verbeterd zou worden zouden ze score van 100!
+Als dit verbeterd zou worden zouden ze een score van 100 krijgen!
 
 <img width="405" height="134" alt="Schermafbeelding 2025-10-13 121147" src="https://github.com/user-attachments/assets/8c5efc24-799f-4c07-a5e3-5f2d35c23319" />
 
